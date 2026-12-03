@@ -1,0 +1,6 @@
+{
+  "name": "Telecatan",
+  "description": "Mensajería en tiempo real, streaming de películas y música y almacenamiento persistente en la nube.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
